@@ -1,0 +1,243 @@
+{
+ "sample": true,
+ "timezone": "Asia/Kolkata",
+ "tzOffset": "+05:30",
+ "shareUrl": "https://claude.ai/artifact/Uim5wrsT9z2x6wCJ7qMQCL",
+ "theme": "classic",
+ "quality": "auto",
+ "songFile": "",
+ "features": {
+  "music": true,
+  "ganesh": true,
+  "rangoli": true,
+  "petals": true,
+  "scene3d": true,
+  "story": true,
+  "rituals": true,
+  "travel": false,
+  "gifts": true,
+  "baraat": false,
+  "bot": false,
+  "gallery": true,
+  "rsvp": true
+ },
+ "couple": {
+  "bride": "Ananya",
+  "groom": "Aarav",
+  "brideParents": "Daughter of Mr. Rajesh & Mrs. Meena Sharma",
+  "groomParents": "Son of Mr. Vikram & Mrs. Sunita Mehta",
+  "brideBio": "A storyteller who believes every journey is better with chai.",
+  "groomBio": "An engineer by day and a quiet romantic at heart.",
+  "blessing": "Two souls, two families, one beautiful beginning. Come bless us with your love.",
+  "ganeshText": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥"
+ },
+ "countdownISO": "2027-02-13T19:00:00+05:30",
+ "events": [
+  {
+   "id": "roka",
+   "title": "Roka",
+   "start": "2027-02-07T11:00:00+05:30",
+   "venue": "Sample Residence",
+   "address": "12 Garden Road, Ahmedabad",
+   "mapsUrl": "",
+   "desc": "A small family gathering to bless the engagement.",
+   "theme": "roka",
+   "dress": "Pastel festive wear",
+   "hidden": false
+  },
+  {
+   "id": "haldi",
+   "title": "Haldi",
+   "start": "2027-02-11T11:00:00+05:30",
+   "venue": "Sample Garden Lawn",
+   "address": "Sindhu Bhavan Road, Bodakdev, Ahmedabad",
+   "mapsUrl": "",
+   "desc": "Turmeric, marigolds and a lot of laughter.",
+   "theme": "haldi",
+   "dress": "Yellow and white",
+   "hidden": false
+  },
+  {
+   "id": "mehendi",
+   "title": "Mehendi",
+   "start": "2027-02-11T16:00:00+05:30",
+   "venue": "Sample Garden Lawn",
+   "address": "Sindhu Bhavan Road, Bodakdev, Ahmedabad",
+   "mapsUrl": "",
+   "desc": "Henna artists, chai and stories while the designs set.",
+   "theme": "mehendi",
+   "dress": "Green or bright colours",
+   "hidden": false
+  },
+  {
+   "id": "sangeet",
+   "title": "Sangeet",
+   "start": "2027-02-12T19:30:00+05:30",
+   "venue": "Sample Banquet Hall",
+   "address": "Sindhu Bhavan Road, Bodakdev, Ahmedabad",
+   "mapsUrl": "",
+   "desc": "An evening of music, dance and performances by both families.",
+   "theme": "sangeet",
+   "dress": "Glamorous festive wear",
+   "hidden": false
+  },
+  {
+   "id": "wedding",
+   "title": "Wedding",
+   "start": "2027-02-13T19:00:00+05:30",
+   "venue": "Sample Palace Gardens",
+   "address": "Sindhu Bhavan Road, Bodakdev, Ahmedabad",
+   "mapsUrl": "",
+   "desc": "The procession arrives at sunset and the ceremony follows by candlelight.",
+   "theme": "wedding",
+   "dress": "Traditional, jewel tones",
+   "hidden": false
+  },
+  {
+   "id": "reception",
+   "title": "Reception",
+   "start": "2027-02-14T20:00:00+05:30",
+   "venue": "Sample Banquet Hall",
+   "address": "Sindhu Bhavan Road, Bodakdev, Ahmedabad",
+   "mapsUrl": "",
+   "desc": "Dinner and blessings for the newlyweds.",
+   "theme": "reception",
+   "dress": "Formal evening wear",
+   "hidden": false
+  }
+ ],
+ "story": [
+  {
+   "yr": "2019",
+   "title": "How we met",
+   "text": "A friend's birthday, a crowded terrace and one very long conversation about chai."
+  },
+  {
+   "yr": "2020",
+   "title": "The first meeting",
+   "text": "Our first real coffee date. We stayed until the cafe closed."
+  },
+  {
+   "yr": "2023",
+   "title": "A special memory",
+   "text": "A quiet walk by the river and a promise to keep walking together."
+  },
+  {
+   "yr": "2025",
+   "title": "Engagement day",
+   "text": "Both families gathered and the rings were exchanged over a lot of mithai."
+  },
+  {
+   "yr": "2026",
+   "title": "The announcement",
+   "text": "We shared the news and the date with everyone we love."
+  }
+ ],
+ "travel": {
+  "parking": "Sample: Free parking is available inside the venue gate. Valet service is offered in the evening.",
+  "instructions": "Sample: The venue is about 20 minutes from the airport and 15 minutes from the railway station. Taxis and autos are easy to find.",
+  "hotels": [
+   {
+    "name": "Sample Hotel One",
+    "note": "5 minutes from the venue",
+    "mapsUrl": ""
+   },
+   {
+    "name": "Sample Hotel Two",
+    "note": "10 minutes from the venue",
+    "mapsUrl": ""
+   }
+  ]
+ },
+ "rituals": [
+  {
+   "id": "ganesh",
+   "title": "Ganesh Puja",
+   "meaning": "Many families begin with a prayer to Ganesha, who is invoked to remove obstacles before something new starts.",
+   "note": "Some families begin with a different prayer or none at all.",
+   "enabled": true
+  },
+  {
+   "id": "varmala",
+   "title": "Varmala",
+   "meaning": "The couple exchange garlands. It is a joyful welcome and a sign that each accepts the other.",
+   "note": "Also called Jaimala in some regions.",
+   "enabled": true
+  },
+  {
+   "id": "kanyadaan",
+   "title": "Kanyadaan",
+   "meaning": "In many traditions the bride's parents give their blessing and entrust her to the new family. Many families today also see it as a shared blessing from both sides.",
+   "note": "Not every family includes this ritual.",
+   "enabled": true
+  },
+  {
+   "id": "pheras",
+   "title": "Saat Phere",
+   "meaning": "The couple walk around the sacred fire seven times. Each round stands for a promise, such as nourishment, strength, prosperity and lifelong friendship.",
+   "note": "The number of rounds and the vows differ between regions.",
+   "enabled": true
+  },
+  {
+   "id": "vidaai",
+   "title": "Vidaai",
+   "meaning": "The farewell, where the bride leaves her parents' home with their blessings. It is often an emotional moment for both families.",
+   "note": "Some families keep it short or skip it.",
+   "enabled": false
+  }
+ ],
+ "gifts": {
+  "enabled": true,
+  "note": "Your blessings are the best gift. If you wish to give something, the family has shared these preferences.",
+  "preferences": "Sample: We would love blessings and wishes. Please no bouquets.",
+  "registryLinks": [],
+  "upi": {
+   "enabled": false,
+   "id": "",
+   "name": ""
+  }
+ },
+ "baraat": {
+  "status": "none",
+  "updatedAt": "",
+  "note": ""
+ },
+ "guests": [
+  {
+   "slug": "sharma-family",
+   "name": "The Sharma Family",
+   "message": "We are so happy you can be with us. Your presence will make every moment brighter.",
+   "events": null
+  },
+  {
+   "slug": "friends-circle",
+   "name": "Our Friends",
+   "message": "You have laughed with us for years. Come celebrate with us.",
+   "events": [
+    "haldi",
+    "mehendi",
+    "sangeet",
+    "wedding",
+    "reception"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is there a dress code",
+   "a": "Each event has its own dress code. You can see it on the event card."
+  },
+  {
+   "q": "Can I bring children",
+   "a": "Yes, children are welcome at all events."
+  }
+ ],
+ "contact": {
+  "name": "the family",
+  "phone": ""
+ },
+ "rsvp": {
+  "by": "Please reply by 15 January 2027",
+  "whatsapp": ""
+ }
+}
